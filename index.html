@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>RETRO PINBALL</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="game-container">
+        
+        <div id="home-screen" class="screen">
+            <h1 class="game-title">RETRO<br>PINBALL</h1>
+            <div class="menu-buttons">
+                <button id="start-btn" class="pixel-btn">START GAME</button>
+                <button id="rank-btn" class="pixel-btn">RANKING</button>
+            </div>
+        </div>
+
+        <div id="ranking-screen" class="screen hidden">
+            <h2 class="screen-title">BEST SCORES</h2>
+            <ol id="ranking-list">
+                </ol>
+            <button id="back-to-menu-btn" class="pixel-btn">BACK</button>
+        </div>
+
+        <div id="play-screen" class="screen hidden">
+            <div id="hud">
+                <div class="hud-item">SCORE:<span id="score-val">000000</span></div>
+                <div class="hud-item">BALL:<span id="ball-val">3</span></div>
+            </div>
+            
+            <canvas id="gameCanvas"></canvas>
+
+            <div id="touch-controls">
+                <button id="left-touch" class="touch-btn">LEFT</button>
+                <button id="launch-touch" class="touch-btn">LAUNCH</button>
+                <button id="right-touch" class="touch-btn">RIGHT</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
